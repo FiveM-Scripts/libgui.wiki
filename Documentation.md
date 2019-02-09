@@ -61,4 +61,33 @@ Types:
 2: Decimals only
 3: Masked input (e.g. passwords)
 
+# Text Item
+* setText(text)
 
+Sets the text
+
+# Button
+* setText(text)
+
+Sets the text inside the button
+
+* setDisabled(disabled)
+
+Disables the button
+
+# Text Field Item
+* getText()
+
+Returns the text inside the text field
+
+* setText(text)
+
+Sets the text inside the text field
+
+* setDisabled(disabled)
+
+Disables the text field
+
+* setOnEnter(function)
+
+Executes this function once enter has been pressed while the text field is focused
